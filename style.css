@@ -1,0 +1,140 @@
+/* Global Styles */
+body {
+    background-color: #000;
+    color: #00FF41; /* Green text color */
+    font-family: 'Consolas', 'Monaco', 'Lucida Console', 'Courier New', monospace;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Header Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #00FF41; /* Green text color */
+}
+
+#project-name, #overall-progress-bar-container {
+    /* Basic alignment, more specific styling can be added later */
+    display: flex;
+    align-items: center;
+}
+
+/* Progress Bar Styling */
+#overall-progress-bar-container {
+    display: flex;
+    align-items: center;
+}
+
+#overall-progress-bar {
+    width: 200px;
+    height: 20px;
+    border: 1px solid #00FF41; /* Green text color */
+    margin-left: 10px;
+}
+
+#overall-progress-bar-fill {
+    height: 100%;
+    width: 0%; /* Initially empty */
+    background-color: #00FF41; /* Green text color */
+}
+
+/* Main Content Area */
+main {
+    flex-grow: 1; /* Takes up available space */
+    padding: 10px;
+}
+
+#data-field-container {
+    width: 100%;
+    height: 100%;
+    /* border: 1px dashed #00FF41; */ /* Green text color - placeholder styling, replaced by table border */
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    display: flex; /* To center the table if it's smaller than the container */
+    justify-content: center;
+    align-items: center;
+}
+
+/* Number Grid Styling */
+#data-field-container table {
+    border-collapse: collapse; /* Ensures borders are neat */
+}
+
+#data-field-container td {
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    border: 1px solid #00FF41; /* Green text color */
+    padding: 5px;
+    cursor: default;
+}
+
+.selected-cell {
+    background-color: #00FF41; /* Green text color */
+    color: #000000; /* Black text color for contrast */
+}
+
+.cell-flying {
+    background-color: #333 !important; /* Dark background */
+    color: #333 !important; /* Dark text to "hide" it */
+    /* transition: background-color 0.2s ease-out, color 0.2s ease-out; Optional: smooth transition */
+}
+
+/* Bins Area */
+#bins-area {
+    padding: 10px;
+    border-top: 1px solid #00FF41; /* Green text color */
+    min-height: 100px; /* Placeholder height */
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.bin-container {
+    width: 18%;
+    border: 1px solid #00FF41; /* Green text color */
+    padding: 10px;
+    text-align: center;
+    box-sizing: border-box; /* Include padding and border in width calculation */
+}
+
+.bin-label {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+.temper-labels {
+    font-size: 0.8em;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-around; /* Distribute temper labels */
+    flex-wrap: wrap; /* Allow wrapping if space is tight */
+}
+
+.temper-labels span {
+    margin: 2px; /* Spacing around each temper label */
+}
+
+.bin-progress-bar {
+    height: 15px;
+    border: 1px solid #00FF41; /* Green text color */
+    margin-top: 5px;
+}
+
+.bin-progress-bar-fill {
+    height: 100%;
+    width: 0%; /* Initially empty */
+    background-color: #00FF41; /* Green text color */
+}
+
+
+/* Footer Styling */
+footer {
+    padding: 10px;
+    border-top: 1px solid #00FF41; /* Green text color */
+    text-align: center;
+}
